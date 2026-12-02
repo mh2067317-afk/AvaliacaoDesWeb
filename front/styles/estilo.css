@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dedee7;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+  
+}
+
+.etiqueta {
+    color: #2dd4bf;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+h1 {
+    color: #8b5cf6;
+}
+
+.subtitulo {
+    color: gray;
+
+}
+
+.card {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin:5px 0 10 px 0;
+    border: none;
+    border-radius: 10px;
+
+}
+
+button {
+    background-color: #8b5cf6;
+    color: white;
+    padding: 20px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.item {
+    background-color: #2d2d4a;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.tag.E {
+    color: #2dd4bf;
+
+
+}
+
+.tag.S{
+    color: #fb7185;
+}
+   

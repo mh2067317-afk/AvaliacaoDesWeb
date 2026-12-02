@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Estoque</title>
+    <link rel="stylesheet" href="styles/estilo.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <p class="etiqueta">Painel de Controle</p>
+            <h1>Controle de Estoque</h1>
+        <p class="subtitulo"> Cadastre, Consulte, Atualize e Delete movimentações em um só lugar</p>
+        </header>
+
+        <section class="card">
+            <p class="etiqueta"> Dados das Movimentações</p>
+            <h2>Gerenciar Estoque</h2>
+
+            <div class="Campos">
+                <label>ID
+                    <input type="number" id="id:" placeholder="Ex: 123">
+                </label>
+                <label>Produto
+                    <input type="text" id="produto" placeholder="Ex: Nome do Produto">
+                </label>
+                <label>Quantidade
+                    <input type="number" id="quantidade" placeholder="Ex: 10">
+                </label>
+                <label>Responsavel
+                    <input type="text" id="responsavel" placeholder="Ex: Nome do Responsavel">
+                </label>
+            </div>
+
+            <div class="botoes">
+                <button id="cadastrar">Cadastrar</button>
+                <button id="consultar">Consultar</button>
+                <button id="atualizar">Atualizar</button>
+                <button id="deletar">Deletar</button>
+            </div>
+            <p id="Mensagem"></p>
+        </section>
+
+        <section class="card">
+            <p class="etiqueta">Cadastros</p>
+            <h2>Lista de Movimentações</h2>
+
+            <div id="lista"></div>
+        </section>
+
+
